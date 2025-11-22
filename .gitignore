@@ -1,0 +1,67 @@
+# Arquivo .gitignore convencional para projetos diversos
+# Remova/edite seções que não se aplicam ao seu projeto
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Logs e arquivos temporários
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Arquivos de ambiente / segredos
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.*
+*.secret
+
+# Diretórios de build / distribuição
+dist/
+build/
+out/
+public/build/
+coverage/
+*.tgz
+
+# Node
+node_modules/
+.pnp/
+.pnp.js
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.nupkg
+*.snk
+.vs/
+coverage
+
+# Containers / Cachês
+docker-compose.override.yml
+*.logcontainer
+.cache/
+.cache-loader/
+
+# Outros arquivos gerados
+*.lock
+*.sqlite
+*.db
+*.DS_Store
+
+# Ajuste conforme necessário para seu projeto
